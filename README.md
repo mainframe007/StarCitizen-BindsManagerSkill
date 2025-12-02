@@ -1,2 +1,2 @@
 # StarCitizen-BindsManagerSkill
-Star Citizen Keybinds maanger skill for the Wingman AI application.
+Star Citizen Keybinds manger skill for the Wingman AI application.
